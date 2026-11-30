@@ -391,7 +391,8 @@ footer{
 .wordmark .wm-text{color:inherit;}
 .wordmark em{font-style:normal; color:var(--brass);}
 /* On the light header, brass is under 3:1: use brass-dark there. */
-header .wordmark em{color:var(--brass-dark);}
+/* A shade darker than --brass-dark so "Code" reads at 5:1 on the paper background (brass-dark was 4.1:1). */
+header .wordmark em{color:#7f6429;}
 
 /* ---------- Layout from the brand voice (voice.md) ---------- */
 /* A closing line at the end of a section. */
